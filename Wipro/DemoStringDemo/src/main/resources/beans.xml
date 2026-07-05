@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xmlns:context="http://www.springframework.org/schema/context"
+xsi:schemaLocation="http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/context
+http://www.springframework.org/schema/context/spring-context.xsd">
+<bean id="employee" class="beanpkg.Employee" autowire="byName">
+<property name="eid" value="100"></property>
+<property name="name" value="Athma"></property>
+<property name="sal" value="30000"></property>
+</bean>
+<bean id="Department" class="beanpkg.Department"> 
+<!-- Value for dno,dname,loc is injected here -->
+<property name="dno" value="10"></property>
+<property name="dname" value="IT"></property>
+<property name="loc" value="Chennai"></property>
+</bean>
+</beans>

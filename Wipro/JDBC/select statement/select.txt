@@ -1,0 +1,3 @@
+create table Employee (empid number(4),lastname varchar(20),jobid number(4),hiredate date)
+select * from Employee;
+Alter table Employee RENAME hiredate to startdate

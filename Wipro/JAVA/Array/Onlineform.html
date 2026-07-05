@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+<style>
+body {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+font-family: Arial, sans-serif;
+}
+
+label {
+display: block;
+margin-bottom: 10px;
+font-weight: bold;
+}
+
+input, select {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+margin-bottom: 20px;
+box-sizing: border-box;
+font-size: 16px;
+}
+
+textarea {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+margin-bottom: 20px;
+box-sizing: border-box;
+font-size: 16px;
+}
+
+button {
+background-color: #4CAF50;
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 16px;
+}
+
+button:hover {
+background-color: #3e8e41;
+}
+</style>
+</head>
+<body>
+<form>
+<h1 style="text-align: center;">Registration Form</h1>
+<hr>
+<label>Username:</label>
+<input type="text" placeholder="Enter your username" required>
+<label>Password:</label>
+<input type="password" placeholder="Enter your password" required>
+<label>Confirm Password:</label>
+<input type="password" placeholder="Confirm your password" required>
+<label>Name:</label>
+<input type="text" placeholder="Enter your name" required>
+<label>Gender:</label>
+<input type="radio" name="gender" value="male" required> Male
+<input type="radio" name="gender" value="female" required> Female
+<input type="radio" name="gender" value="other" required> Other
+<label>Address:</label>
+<textarea placeholder="Enter your address"></textarea>
+<label>Profession:</label>
+<select>
+<option value="">Select One</option>
+<option value="student">Student</option>
+<option value="teacher">Teacher</option>
+<option value="engineer">Engineer</option>
+<option value="other">Other</option>
+</select>
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+</form>
+</body>
+</html>

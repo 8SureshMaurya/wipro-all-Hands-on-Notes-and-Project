@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+<bean id="test1" class="com.wipro.Test">
+		<property name="testId" value="1"></property>
+		<property name="testTitle" value="Hibernate"></property>
+		<property name="testMarks" value="80"></property>
+	</bean>
+	<bean id="test2" class="com.wipro.Test">
+		<property name="testId" value="2"></property>
+		<property name="testTitle" value="Spring And Spring Boot"></property>
+		<property name="testMarks" value="93"></property>
+	</bean>
+	<bean id="student1" class="com.wipro.Student">
+		<property name="studentId" value="01"></property>
+		<property name="studentName" value="Dheeraj Shahi"></property>
+		<property name="studentTest" ref="test1"></property>
+	</bean>
+	<bean id="student2" class="com.wipro.Student">
+		<property name="studentId" value="02"></property>
+		<property name="studentName" value="Aman Shahi"></property>
+		<property name="studentTest" ref="test2"></property>
+	</bean>
+</beans>

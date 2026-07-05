@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+<bean id="country1" class="com.wipro.Country">
+		<property name="countryId" value="01"></property>
+		<property name="countryName" value="India"></property>
+	</bean>
+	<bean id="country2" class="com.wipro.Country">
+		<property name="countryId" value="02"></property>
+		<property name="countryName" value="Australia"></property>
+	</bean>
+	<bean id="player1" class="com.wipro.Player">
+		<property name="playerId" value="Player 1"></property>
+		<property name="playerName" value="Rohit Sharma"></property>
+		<property name="country" ref="country1"></property>
+	</bean>
+	<bean id="player2" class="com.wipro.Player">
+		<property name="playerId" value="Player 2"></property>
+		<property name="playerName" value="Virat Kohli"></property>
+		<property name="country" ref="country1"></property>
+	</bean>
+	<bean id="player3" class="com.wipro.Player">
+		<property name="playerId" value="Player 3"></property>
+		<property name="playerName" value="Mahendra Singh Dhoni"></property>
+		<property name="country" ref="country1"></property>
+	</bean>
+	<bean id="player4" class="com.wipro.Player">
+		<property name="playerId" value="Player 4"></property>
+		<property name="playerName" value="David Warner"></property>
+		<property name="country" ref="country2"></property>
+	</bean>
+	<bean id="player5" class="com.wipro.Player">
+		<property name="playerId" value="Player 5"></property>
+		<property name="playerName" value="Steve Smith"></property>
+		<property name="country" ref="country2"></property>
+	</bean>
+</beans>
